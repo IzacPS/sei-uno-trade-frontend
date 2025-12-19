@@ -1,0 +1,111 @@
+========================================
+CONECTASEI - INSTALAÇÃO E EXECUÇÃO
+========================================
+
+REQUISITOS
+----------
+- Node.js 18+
+- npm 9+ ou pnpm
+
+INSTALAÇÃO
+----------
+
+1. Abra o terminal nesta pasta (frontend-nuxt)
+
+2. Instale as dependências:
+
+   npm install
+
+3. Execute o servidor de desenvolvimento:
+
+   npm run dev
+
+4. Abra o navegador em:
+
+   http://localhost:3000
+
+ESTRUTURA DO PROJETO
+--------------------
+
+frontend-nuxt/
+├── app.vue                      # Componente raiz
+├── nuxt.config.ts               # Configuração Nuxt
+├── package.json                 # Dependências
+│
+├── assets/css/main.css          # Estilos globais
+│
+├── components/                  # Componentes Vue
+│   ├── AppSidebar.vue          # Menu lateral
+│   ├── AppHeader.vue           # Cabeçalho
+│   ├── StatCard.vue            # Card de estatística
+│   └── ProcessModal.vue        # Modal de processo
+│
+├── composables/                 # Lógica reutilizável
+│   ├── useMockData.ts          # Dados de exemplo
+│   └── useApi.ts               # Cliente API
+│
+├── layouts/                     # Templates
+│   └── default.vue             # Layout padrão
+│
+├── pages/                       # Páginas (rotas automáticas)
+│   ├── index.vue               # Dashboard (/)
+│   ├── processos.vue           # /processos
+│   ├── intimacoes.vue          # /intimacoes
+│   ├── peticionar.vue          # /peticionar
+│   ├── documentos.vue          # /documentos
+│   ├── orgaos.vue              # /orgaos
+│   ├── relatorios.vue          # /relatorios
+│   └── configuracoes.vue       # /configuracoes
+│
+├── README.md                    # Documentação completa
+├── QUICK_START.md              # Guia rápido
+└── .env.example                # Configuração de exemplo
+
+PÁGINAS DISPONÍVEIS
+-------------------
+
+/ ........................... Dashboard com stats e processos recentes
+/processos .................. Lista completa com filtros
+/intimacoes ................. Intimações pendentes
+/peticionar ................. Formulário de peticionamento
+/documentos ................. Gestão de documentos
+/orgaos ..................... Órgãos conectados
+/relatorios ................. Gráficos e analytics
+/configuracoes .............. Configurações do sistema
+
+COMANDOS
+--------
+
+npm run dev ................. Servidor de desenvolvimento
+npm run build ............... Build para produção
+npm run preview ............. Preview do build
+npm run generate ............ Gerar site estático
+
+DADOS DE TESTE
+--------------
+
+O sistema usa dados mockados (fake) para demonstração.
+Todos os processos, documentos e estatísticas são fictícios.
+
+Para conectar ao backend real, veja README.md seção "Integração com Backend".
+
+TECNOLOGIAS
+-----------
+
+- Nuxt 4 (Vue 3 + TypeScript)
+- NuxtUI 3 (Componentes)
+- Tailwind CSS (Estilos)
+- Lucide Icons (Ícones)
+
+SUPORTE
+-------
+
+- Documentação: README.md
+- Guia rápido: QUICK_START.md
+- Nuxt Docs: https://nuxt.com/docs
+- NuxtUI: https://ui.nuxt.com
+
+========================================
+Criado a partir do index.html original
+Migração completa para Nuxt 4
+========================================

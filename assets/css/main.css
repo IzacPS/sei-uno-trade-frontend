@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Status badges - pure CSS */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 600;
+}
+
+.status-ativo {
+  background-color: rgb(219 234 254);
+  color: rgb(30 58 138);
+}
+
+.dark .status-ativo {
+  background-color: rgb(30 58 138 / 0.3);
+  color: rgb(96 165 250);
+}
+
+.status-intimacao {
+  background-color: rgb(254 249 195);
+  color: rgb(146 64 14);
+}
+
+.dark .status-intimacao {
+  background-color: rgb(146 64 14 / 0.3);
+  color: rgb(250 204 21);
+}
+
+.status-concluido {
+  background-color: rgb(209 250 229);
+  color: rgb(6 95 70);
+}
+
+.dark .status-concluido {
+  background-color: rgb(6 95 70 / 0.3);
+  color: rgb(74 222 128);
+}
+
+.status-aguardando {
+  background-color: rgb(243 232 255);
+  color: rgb(107 33 168);
+}
+
+.dark .status-aguardando {
+  background-color: rgb(107 33 168 / 0.3);
+  color: rgb(192 132 252);
+}
+
+/* Process cards */
+.process-card {
+  background-color: white;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  border-left-width: 4px;
+  border-left-color: rgb(229 231 235);
+  transition: all 0.2s;
+}
+
+.dark .process-card {
+  background-color: rgb(31 41 55);
+  border-left-color: rgb(55 65 81);
+}
+
+.process-card:hover {
+  border-left-color: #667eea;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.process-card.urgent {
+  border-left-color: rgb(239 68 68);
+}
+
+/* Timeline */
+.timeline-item {
+  position: relative;
+  padding-left: 2rem;
+  padding-bottom: 1.5rem;
+}
+
+.timeline-item:before {
+  content: '';
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  bottom: 0;
+  width: 2px;
+  background-color: rgb(229 231 235);
+}
+
+.dark .timeline-item:before {
+  background-color: rgb(55 65 81);
+}
+
+.timeline-item:last-child:before {
+  display: none;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 0;
+  top: 0.25rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+  background-color: white;
+  border: 3px solid #667eea;
+}
+
+.dark .timeline-dot {
+  background-color: rgb(31 41 55);
+}

@@ -1,0 +1,22 @@
+{
+  "name": "conectasei-nuxt",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.2.1",
+    "nuxt": "^4.2.2",
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.81",
+    "typescript": "^5.9.3"
+  }
+}
